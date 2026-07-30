@@ -1,0 +1,9 @@
+# Local credentials and deployment settings
+facebook_key.json
+config.py
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
